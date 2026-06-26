@@ -1,0 +1,467 @@
+/* ==========================================================================
+   1. GOOGLE FONTS (STANDARD W3SCHOOLS METHOD)
+   ========================================================================== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+/* ==========================================================================
+   2. GAYA ASAS & RESET (BASE STYLES)
+   ========================================================================== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #FCE4EC; /* DIKEMAS KINI: Warna Soft Pink yang lebih pekat dan jelas */
+    color: #4A3E4D;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* --- TETAPAN TAJUK --- */
+h1, h2, h3 {
+    font-family: 'Poppins', sans-serif;
+}
+
+h2 {
+    color: #6A1B9A;
+    border-bottom: 3px solid #F8BBD0;
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+h3 {
+    margin: 15px 0 10px 0;
+    font-weight: 600;
+}
+
+.degree-title,
+.diploma-title,
+.project-title,
+.exp-role,
+.ref-name {
+    color: #880E4F;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+}
+
+.intro-text, .table-intro { 
+    margin-bottom: 20px; 
+}
+
+.university-meta, .exp-date, .achieve-date, .ref-title { 
+    font-style: italic; 
+    color: #757575; 
+}
+
+.course-desc, .project-text, .achieve-desc { 
+    font-size: 0.95em; 
+}
+
+/* ==========================================================================
+   3. STRUKTUR UTAMA (HEADER, NAV, CONTAINER, FOOTER)
+   ========================================================================== */
+header {
+    /* KEMBALI: Gambar banner dipasang semula dengan lapisan warna ungu yang cantik */
+    background-image: linear-gradient(rgba(40, 20, 50, 0.5), rgba(40, 20, 50, 0.6)), url('image/header.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 60px 20px;
+    text-align: center;
+    border-bottom: 4px solid #880E4F;
+}
+
+.header-logo {
+    width: 110px;        
+    height: auto;        
+    margin-bottom: 12px; 
+}
+
+header h1 { 
+    font-size: 2.6em; 
+    margin-bottom: 8px; 
+    font-weight: 700; 
+    color: #FFFFFF;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5); /* Supaya teks putih jelas atas gambar */
+}
+
+header p { 
+    font-size: 1.2em; 
+    color: #F8BBD0;
+    font-weight: 600; 
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+/* --- MENU NAVIGASI (KREATIF & KEMAS) --- */
+nav {
+    background-color: #FFFFFF;
+    border-bottom: 3px solid #F8BBD0;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav ul { 
+    list-style-type: none; 
+}
+
+nav ul li { 
+    display: inline-block; 
+}
+
+nav ul li a {
+    display: block;
+    padding: 14px 20px;
+    text-decoration: none;
+    color: #6A1B9A;
+    font-weight: 600;
+    font-size: 0.95em;
+    transition: 0.3s; /* Kesan tukar warna yang lembut mengikut tutorial W3Schools */
+}
+
+nav ul li a:hover {
+    background-color: #F8BBD0;
+    color: #FFFFFF;
+}
+
+nav ul li a.active {
+    background-color: #6A1B9A;
+    color: #FFFFFF;            
+    border-bottom: 3px solid #880E4F;
+}
+
+/* --- KOTAK KANDUNGAN (ROUNDED KREATIF) --- */
+.container {
+    width: 85%;
+    max-width: 1100px;
+    margin: 45px auto;
+    background-color: #FFFFFF;
+    padding: 40px;
+    border: 2px solid #E1BEE7; 
+    border-radius: 12px; /* Membuatkan bucu kotak bulat dan comel */
+}
+
+.dashed-line {
+    border: 0;
+    border-top: 2px dashed #F8BBD0;
+    margin: 30px 0;
+}
+
+.multimedia-box {
+    margin-top: 30px;
+    padding: 20px;
+    background-color: #FFF8FA;
+    border: 2px dashed #E1BEE7;
+    border-radius: 8px;
+}
+
+.multimedia-flex {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 15px;
+}
+
+/* --- FOOTER --- */
+footer {
+    background-color: #E8EAF6;
+    text-align: center;
+    padding: 30px 20px;
+    font-size: 0.85em;
+    color: #5C6BC0;
+    margin-top: 60px;
+    border-top: 2px solid #C5CAE9;
+}
+
+footer a, .social-links a, .ref-contact-list a { 
+    text-decoration: none; 
+    color: #6A1B9A; 
+    font-weight: 600;
+}
+
+footer a:hover, .social-links a:hover, .ref-contact-list a:hover { 
+    text-decoration: underline; 
+}
+
+#backToTopBtn {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background-color: #B583A6;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 0.85em;
+    transition: 0.3s;
+}
+
+#backToTopBtn:hover {
+    background-color: #6A1B9A;
+}
+
+.profile-img {
+    border: 4px solid #F8BBD0;
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+    margin: 15px auto;
+    display: block;
+    object-fit: cover;
+}
+
+/* ==========================================================================
+   4. IDENTITI PELAJAR (STUDENT IDENTIFICATION)
+   ========================================================================== */
+.student-container { 
+    max-width: 700px; 
+}
+
+.student-title { 
+    text-align: center; 
+}
+
+.image-center-wrapper { 
+    text-align: center; 
+    margin-bottom: 15px; 
+}
+
+.profile-sidebar {
+    text-align: center;
+    margin-bottom: 25px;
+    width: 100%;
+}
+
+.student-profile-img {
+    width: 190px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    border: 2px solid #E1BEE7;
+    border-radius: 8px;
+}
+
+.student-table { 
+    margin: 20px auto; 
+    width: 100%; 
+}
+
+.student-th-width { 
+    width: 35%; 
+}
+
+.student-link { 
+    color: #6A1B9A; 
+    font-weight: bold; 
+}
+
+.student-btn-wrapper { 
+    text-align: center; 
+    margin-top: 25px; 
+}
+
+.student-back-btn {
+    background-color: #B583A6;
+    color: white;
+    padding: 12px 24px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.student-back-btn:hover {
+    background-color: #6A1B9A;
+}
+
+/* ==========================================================================
+   5. JADUAL MAKLUMAT (STANDARD W3SCHOOLS TABLES)
+   ========================================================================== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+table, th, td { 
+    border: 1px solid #E1BEE7; 
+}
+
+th, td { 
+    padding: 12px;
+    text-align: left; 
+}
+
+th { 
+    background-color: #F3E5F5; 
+    color: #6A1B9A; 
+    font-weight: 600; 
+}
+
+tr:nth-child(even) { 
+    background-color: #FFF8FA; 
+}
+
+/* ==========================================================================
+   6. PENDIDIKAN & PENGALAMAN (TIMELINE METHOD)
+   ========================================================================== */
+.timeline-list { list-style-type: square; padding-left: 20px; }
+.timeline-item-bachelor { margin-bottom: 20px; }
+.timeline-item-diploma { margin-bottom: 10px; }
+.timeline-wrapper { padding-left: 20px; margin-top: 20px; border-left: 4px solid #B583A6; }
+.timeline-block { margin-bottom: 25px; padding: 10px 0; }
+.exp-company { font-weight: 600; display: inline-block; margin-right: 10px; }
+.exp-list { margin-top: 5px; padding-left: 20px; list-style-type: square; }
+
+/* ==========================================================================
+   7. KEMAHIRAN (W3SCHOOLS PROGRESS BAR)
+   ========================================================================== */
+.skills-container { width: 100%; background-color: #F1F1F1; margin-bottom: 15px; border-radius: 5px; overflow: hidden; }
+.skill-bar { text-align: right; padding: 5px 10px; color: white; font-weight: bold; font-size: 0.85em; }
+.html-css { width: 85%; background-color: #B583A6; }
+.ui-ux { width: 80%; background-color: #F8BBD0; color: #4A3E4D; }
+.sys-analysis { width: 80%; background-color: #9FA8DA; }
+.db-mgmt { width: 75%; background-color: #4DB6AC; }
+.data-analytics { width: 75%; background-color: #BA68C8; }
+.ms-office { width: 95%; background-color: #F06292; }
+.figma { width: 90%; background-color: #FFB74D; color: #4A3E4D; }
+.vscode { width: 80%; background-color: #64B5F6; }
+.mysql { width: 80%; background-color: #AFB42B; }
+
+/* CSS Grid W3Schools Standard */
+.soft-skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin-top: 20px; }
+.soft-skill-tag { display: block; text-align: center; background-color: #FFF8FA; color: #6A1B9A; padding: 12px 15px; border: 1px solid #E1BEE7; border-radius: 6px; font-weight: 500; font-size: 0.95em; transition: 0.3s; }
+.soft-skill-tag:hover { background-color: #6A1B9A; color: #FFFFFF; }
+
+/* ==========================================================================
+   8. PROJEK & PENCAPAIAN (GRID DISPLAY METHOD)
+   ========================================================================== */
+.project-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px; margin-top: 20px; }
+.achieve-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; margin-top: 20px; }
+.project-column, .achieve-box { border: 1px solid #E1BEE7; border-radius: 8px; background-color: #FFFFFF; display: flex; flex-direction: column; overflow: hidden; }
+.project-column { background-color: #FFF8FA; padding: 20px; }
+.achieve-content { padding: 15px; }
+.project-column:hover, .achieve-box:hover { border-color: #880E4F; background-color: #FFF8FA; } 
+.achieve-img-wrapper { width: 100%; height: 220px; background-color: #F5F5F5; border-bottom: 1px solid #E1BEE7; display: flex; align-items: center; justify-content: center; padding: 5px; }
+.achieve-img { max-width: 100%; max-height: 100%; object-fit: contain; }
+.project-badge, .achieve-tag { display: inline-block; font-weight: 600; font-size: 0.8em; padding: 3px 8px; border-radius: 4px; margin-bottom: 10px; width: fit-content; }
+.badge-web { background-color: #E8EAF6; color: #3F51B5; }
+.badge-ui, .tag-award { background-color: #FCE4EC; color: #C2185B; }
+.badge-group, .tag-academic { background-color: #F3E5F5; color: #6A1B9A; }
+.tag-cert { background-color: #E8EAF6; color: #3F51B5; }
+
+/* ==========================================================================
+   9. GALERI GAMBAR (GALLERY)
+   ========================================================================== */
+.gallery-grid { margin-top: 25px; }
+.gallery-item { margin-bottom: 20px; background-color: #FFFFFF; border: 1px solid #E1BEE7; border-radius: 6px; padding: 10px; }
+.gallery-img { display: block; width: 100%; height: auto; max-height: 250px; object-fit: cover; }
+.gallery-overlay { margin-top: 10px; }
+.overlay-title { font-weight: 600; color: #6A1B9A; }
+.overlay-desc { font-size: 0.85em; color: #757575; }
+
+/* ==========================================================================
+   10. HALAMAN MAKLUMAT HUBUNGI & RUJUKAN (KREATIF & KEMAS)
+   ========================================================================== */
+.contact-card-wrapper { max-width: 750px; margin: 20px auto; }
+.contact-info-section { background-color: #FFF8FA; border: 2px solid #E1BEE7; border-radius: 8px; padding: 30px; }
+.professional-contact-list { list-style-type: none; margin-top: 25px; }
+.professional-contact-list li { display: flex; flex-wrap: wrap; padding: 15px 0; border-bottom: 1px dashed #E1BEE7; font-size: 1em; }
+.professional-contact-list li:last-child { border-bottom: none; padding-bottom: 5px; }
+.contact-label { width: 35%; font-weight: 700; color: #880E4F; }
+.contact-value { width: 65%; color: #4A3E4D; }
+.contact-value a { color: #6A1B9A; text-decoration: none; font-weight: 600; }
+.contact-value a:hover { text-decoration: underline; }
+
+/* Butang Kreatif W3Schools Button Style */
+.download-resume-btn { 
+    display: inline-block; 
+    background-color: #B583A6; 
+    color: #FFFFFF !important; 
+    padding: 10px 20px; 
+    font-size: 0.95em; 
+    font-weight: bold; 
+    text-decoration: none; 
+    border-radius: 5px;
+    transition: 0.3s;
+}
+.download-resume-btn:hover { 
+    background-color: #6A1B9A; 
+}
+
+@media (max-width: 600px) {
+    .professional-contact-list li { flex-direction: column; }
+    .contact-label, .contact-value { width: 100%; }
+    .contact-label { margin-bottom: 5px; }
+}
+
+/* --- KAD RUJUKAN BERKEMBAR (CREATIVE GRID) --- */
+.ref-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.ref-card {
+    background-color: #FFFFFF;
+    border: 2px solid #E1BEE7;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.ref-card-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+    border-bottom: 1px dashed #F8BBD0;
+    padding-bottom: 12px;
+}
+
+.ref-avatar {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: #6A1B9A;
+    color: white;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.1em;
+    flex-shrink: 0;
+}
+
+.alt-avatar {
+    background-color: #B583A6;
+}
+
+.ref-info {
+    width: 100%;
+}
+
+.ref-contact-list {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.ref-contact-list li {
+    margin-bottom: 8px;
+    font-size: 0.92em;
+}
+
+.ref-contact-list li:last-child {
+    margin-bottom: 0;
+}
